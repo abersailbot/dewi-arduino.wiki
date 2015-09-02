@@ -2,7 +2,7 @@ PlatformIO is a new command line building tool for the Arduino and other embedde
 
 # Setting up platformIO on the pi:
 
-sudo apt-get install libmpc-dev libelf1 libftdi1
+sudo apt-get install libmpc-dev libelf1 libftdi1 &&
 sudo python -c "$(curl -fsSL https://raw.githubusercontent.com/platformio/platformio/master/scripts/get-platformio.py)"
 
 ## Setting up a project
